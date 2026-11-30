@@ -15,9 +15,9 @@ I enjoy turning ideas into projects—and improving one step at a time.
 
 - 🎓 First-year engineering student
 - 💻 Learning **Python, HTML, CSS, and JavaScript**
-- 🎨 I love sketching, drawing, and experimenting with visual ideas
-- 📸 Interested in photo editing and creative composition
-- 🌱 Currently exploring web development and AI/software engineering
+- 🎨 Sketching anime, characters, fantasy concepts, and pencil studies
+- 📸 Interested in photo editing, composition, and visual storytelling
+- 🌱 Exploring web development and AI/software engineering
 
 ## 🧰 Tech & Creative Toolkit
 
@@ -27,31 +27,47 @@ I enjoy turning ideas into projects—and improving one step at a time.
 ![HTML5](https://img.shields.io/badge/HTML5-learning-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-learning-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-learning-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Art](https://img.shields.io/badge/Sketching-creative-8B5CF6?style=for-the-badge)
-![Editing](https://img.shields.io/badge/Photo_Editing-creative-EC4899?style=for-the-badge)
+![Sketching](https://img.shields.io/badge/Sketching-Graphite-8B5CF6?style=for-the-badge)
+![Photo Editing](https://img.shields.io/badge/Photo_Editing-Creative-EC4899?style=for-the-badge)
 
 </div>
 
 ## 🚀 What I'm Working On
 
-- Strengthening my programming fundamentals
+- Strengthening programming fundamentals
 - Building beginner-friendly web projects
-- Learning how to create useful, clean, and creative projects
+- Learning to create useful, clean, and creative projects
 - Exploring the intersection of technology and art
 
-## 🎨 My Sketchbook
+## 🎨 Sketchbook — My Art
 
-> A little gallery of my drawings and sketches will live here. I'll keep adding my own artwork as I build this collection.
+A collection of pencil drawings, anime studies, fantasy characters, and creative experiments. These are my own sketches; I cleaned up the photos for a clearer gallery presentation while keeping the original drawing work.
 
-<!-- ARTWORK GALLERY: Add uploaded sketches here later.
-Example:
+### Featured pieces
+
 <p align="center">
-  <img src="images/sketch-01.jpg" width="280" alt="Sketch 1" />
-  <img src="images/sketch-02.jpg" width="280" alt="Sketch 2" />
+  <img src="artwork/03-dancer-and-crane.jpg" width="300" alt="Graphite drawing of a classical dancer and crane" />
+  <img src="artwork/07-knight-armor-study.jpg" width="300" alt="Graphite knight armor study" />
+  <img src="artwork/08-shadow-wolf.jpg" width="300" alt="Graphite shadow wolf fantasy sketch" />
 </p>
--->
 
-*More sketches coming soon ✏️*
+### More from my sketchbook
+
+<p align="center">
+  <img src="artwork/01-anime-dark-character.jpg" width="220" alt="Anime character pencil sketch" />
+  <img src="artwork/02-luffy-pencil-sketch.jpg" width="220" alt="Anime character with straw hat pencil sketch" />
+  <img src="artwork/04-anime-action-sketch.jpg" width="220" alt="Anime action sketch" />
+  <img src="artwork/05-pencil-portrait-study.jpg" width="220" alt="Pencil portrait study" />
+  <img src="artwork/06-creature-concept.jpg" width="220" alt="Creature concept sketch" />
+  <img src="artwork/09-anime-hair-portrait.jpg" width="220" alt="Anime hair portrait sketch" />
+  <img src="artwork/10-gojo-character-sketch.jpg" width="220" alt="Anime character sketch" />
+</p>
+
+*More sketches and visual experiments coming as I keep creating ✏️*
+
+## 📸 Photo Editing
+
+I also enjoy editing photos, experimenting with lighting, contrast, color, and mood. I'll add a separate edit gallery as I collect my best work.
 
 ## 📌 Featured Projects
 
