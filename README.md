@@ -45,25 +45,14 @@ A collection of pencil drawings, anime studies, fantasy characters, and creative
 
 ### Featured pieces
 
-<p align="center">
-  <img src="artwork/03-dancer-and-crane.jpg" width="300" alt="Graphite drawing of a classical dancer and crane" />
-  <img src="artwork/07-knight-armor-study.jpg" width="300" alt="Graphite knight armor study" />
-  <img src="artwork/08-shadow-wolf.jpg" width="300" alt="Graphite shadow wolf fantasy sketch" />
-</p>
+- **Dancer and crane** — detailed traditional-inspired drawing
+- **Knight armor study** — graphite shading and form study
+- **Shadow wolf** — dark fantasy character concept
+- **Anime sketches & portrait studies** — character practice and experiments
 
-### More from my sketchbook
+*The cleaned-up artwork files are prepared in a gallery pack. I'll embed the images once the artwork folder is uploaded to this repository, so the gallery links won't be broken.*
 
-<p align="center">
-  <img src="artwork/01-anime-dark-character.jpg" width="220" alt="Anime character pencil sketch" />
-  <img src="artwork/02-luffy-pencil-sketch.jpg" width="220" alt="Anime character with straw hat pencil sketch" />
-  <img src="artwork/04-anime-action-sketch.jpg" width="220" alt="Anime action sketch" />
-  <img src="artwork/05-pencil-portrait-study.jpg" width="220" alt="Pencil portrait study" />
-  <img src="artwork/06-creature-concept.jpg" width="220" alt="Creature concept sketch" />
-  <img src="artwork/09-anime-hair-portrait.jpg" width="220" alt="Anime hair portrait sketch" />
-  <img src="artwork/10-gojo-character-sketch.jpg" width="220" alt="Anime character sketch" />
-</p>
 
-*More sketches and visual experiments coming as I keep creating ✏️*
 
 ## 📸 Photo Editing
 
