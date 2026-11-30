@@ -39,24 +39,17 @@ I enjoy turning ideas into projects—and improving one step at a time.
 - Learning to create useful, clean, and creative projects
 - Exploring the intersection of technology and art
 
-## 🎨 Sketchbook — My Art
+## 🎨 Sketchbook — Selected Artwork
 
-A collection of pencil drawings, anime studies, fantasy characters, and creative experiments. These are my own sketches; I cleaned up the photos for a clearer gallery presentation while keeping the original drawing work.
-
-### Featured pieces
+Three selected pencil artworks:
 
 - **Dancer and crane** — detailed traditional-inspired drawing
 - **Knight armor study** — graphite shading and form study
 - **Shadow wolf** — dark fantasy character concept
-- **Anime sketches & portrait studies** — character practice and experiments
-
-*The cleaned-up artwork files are prepared in a gallery pack. I'll embed the images once the artwork folder is uploaded to this repository, so the gallery links won't be broken.*
-
-
 
 ## 📸 Photo Editing
 
-I also enjoy editing photos, experimenting with lighting, contrast, color, and mood. I'll add a separate edit gallery as I collect my best work.
+I also enjoy editing photos, experimenting with lighting, contrast, color, and mood.
 
 ## 📌 Featured Projects
 
