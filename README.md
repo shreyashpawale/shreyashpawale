@@ -1,66 +1,62 @@
 <div align="center">
 
-# Hey, I'm Shreyash 👋
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:164E63,100:06B6D4&height=210&section=header&text=SHREYASH%20PAWALE&fontSize=42&fontColor=F8FAFC&fontAlignY=38&desc=BUILDING%20IDEAS%20INTO%20REALITY&descSize=14&descAlignY=58&animation=fadeIn" width="100%" />
 
-### Student • Developer in Progress • Sketch Artist • Photo Editor
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=600&lines=CSE+Student;Frontend+Developer+in+Progress;Python+%7C+JavaScript+%7C+Creative+Tech;Code.+Create.+Keep+Improving." alt="Typing SVG" />
 
-I’m learning to build things with code while exploring creativity through **drawing, photo editing, and visual design**.  
-I enjoy turning ideas into projects—and improving one step at a time.
+<p>
+  <img src="https://img.shields.io/badge/FOCUS-Frontend%20Development-06B6D4?style=flat-square" />
+  <img src="https://img.shields.io/badge/BASED_IN-India-64748B?style=flat-square" />
+  <img src="https://komarev.com/ghpvc/?username=shreyashpawale&style=flat-square&color=0E7490&label=PROFILE+VIEWS" />
+</p>
 
 </div>
 
 ---
 
-## ✨ About Me
+## 01 — About me
 
-- 🎓 First-year engineering student
-- 💻 Learning **Python, HTML, CSS, and JavaScript**
-- 🎨 Sketching anime, characters, fantasy concepts, and pencil studies
-- 📸 Interested in photo editing, composition, and visual storytelling
-- 🌱 Exploring web development and AI/software engineering
+Hey! I'm **Shreyash**, a Computer Science Engineering student who enjoys building things, experimenting with ideas, and learning by creating.
 
-## 🧰 Tech & Creative Toolkit
+- 🎓 First-year CSE student
+- 🌐 Exploring frontend development and interactive web experiences
+- 💻 Working with HTML, CSS, JavaScript, and Python
+- 🎨 Interested in sketching, photo editing, and visual design
+- 🚀 Goal: turn practical ideas into useful projects
+
+## 02 — Tech stack
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-learning-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-learning-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-learning-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-learning-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Sketching](https://img.shields.io/badge/Sketching-Graphite-8B5CF6?style=for-the-badge)
-![Photo Editing](https://img.shields.io/badge/Photo_Editing-Creative-EC4899?style=for-the-badge)
+<img src="https://skillicons.dev/icons?i=html,css,js,python,git,github,vscode&theme=dark" />
 
 </div>
 
-## 🚀 What I'm Working On
+## 03 — Featured project
 
-- Strengthening programming fundamentals
-- Building beginner-friendly web projects
-- Learning to create useful, clean, and creative projects
-- Exploring the intersection of technology and art
+### 🐱 Gesture Meme Detector
 
-## 🎨 Sketchbook — Selected Artwork
+A playful computer-vision project that detects hand gestures through a webcam and displays matching cat memes.
 
-Three selected pencil artworks:
+**Built with:** Python · JavaScript · OpenCV · MediaPipe
 
-- **Dancer and crane** — detailed traditional-inspired drawing
-- **Knight armor study** — graphite shading and form study
-- **Shadow wolf** — dark fantasy character concept
+[![View repository](https://img.shields.io/badge/VIEW_PROJECT-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shreyashpawale/meowmeowcatcam)
 
-## 📸 Photo Editing
+## 04 — What I'm building towards
 
-I also enjoy editing photos, experimenting with lighting, contrast, color, and mood.
+- Creating polished, responsive frontend projects
+- Improving JavaScript and problem-solving fundamentals
+- Building projects that solve everyday problems
+- Learning Git, GitHub, and collaborative development
 
-## 📌 Featured Projects
-
-Check out my repositories for learning experiments, coding practice, and projects as I grow.
-
-## 📊 GitHub
+## 05 — GitHub activity
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=shreyashpawale&show_icons=true&hide_border=true&theme=tokyonight)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=shreyashpawale&layout=compact&hide_border=true&theme=tokyonight)
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=shreyashpawale&show_icons=true&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=22D3EE&text_color=CBD5E1&rank_icon=github" alt="GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shreyashpawale&layout=compact&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=CBD5E1" alt="Most used languages" />
+
+<img width="70%" src="https://streak-stats.demolab.com?user=shreyashpawale&hide_border=true&background=0D1117&ring=22D3EE&fire=06B6D4&currStreakLabel=22D3EE&sideLabels=CBD5E1&dates=94A3B8&currStreakNum=F8FAFC&sideNums=F8FAFC" alt="GitHub contribution streak" />
 
 </div>
 
@@ -68,6 +64,10 @@ Check out my repositories for learning experiments, coding practice, and project
 
 <div align="center">
 
-**Code • Create • Learn • Repeat** ✨
+### BUILD • LEARN • CREATE • REPEAT
+
+*Still learning. Still building. Always improving.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:164E63,100:0F172A&height=100&section=footer" width="100%" />
 
 </div>
